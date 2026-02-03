@@ -10,3 +10,6 @@ or set it as a command and use it as
 
 op "file.png" --w "width
 eg) op "cac.png" --w 512
+
+
+![Spinning Donut](https://media.giphy.com/media/h40jG82K8927e/giphy.gif)
